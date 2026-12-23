@@ -36,8 +36,6 @@
 #include "itkProjectionImageFilter.h"
 
 
-#include "itkMRMLIDImageIO.h"
-#include "itkMRMLIDImageIOFactory.h"
 #include "itkVTKImageToImageFilter.h"
 #include "itkImageToVTKImageFilter.h"
 
